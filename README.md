@@ -36,7 +36,7 @@
 
 ---
 
-## 🎓 Education
+##  Education
 
 - **BUT Informatique, 3rd year – Web and Mobile Development** · IUT Nancy-Charlemagne, Université de Lorraine (France) · 2026–2027
 - **Bachelor of Engineering in Multiplatform Software Development** · Universidad Tecnológica El Retoño (Mexico) · 2024–2028
