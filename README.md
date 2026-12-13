@@ -1,11 +1,11 @@
-# Hi, I'm André Vergara 👋
+# Hi, I'm André Vergara 
 
 **Software development student** from Mexico, currently on an international exchange year at **IUT Nancy-Charlemagne (France)** – BUT Informatique, 3rd year, Web and Mobile Development track.
 
-- 🔭 I build **REST APIs in PHP / Slim** and **responsive front-ends** in HTML, Sass and JavaScript, with Docker.
-- 🎯 **Looking for a 3–4 month full-stack / back-end web development internship** starting February–March 2027.
-- 🌍 Spanish (native) · English (B2) · French (B1)
-- 📫 deloeraandre@gmail.com
+-  I build **REST APIs in PHP / Slim** and **responsive front-ends** in HTML, Sass and JavaScript, with Docker.
+-  **Looking for a 3–4 month full-stack / back-end web development internship** starting February–March 2027.
+-  Spanish (native) · English (B2) · French (B1)
+-  st5016@utr.edu.mx
 
 ---
 
