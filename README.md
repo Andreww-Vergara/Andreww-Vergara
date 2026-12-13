@@ -9,7 +9,7 @@
 
 ---
 
-## 🛠️ Tech stack
+##  Tech stack
 
 **Back-end:** PHP 8 · Slim 4 · REST / HATEOAS · Hexagonal architecture · PHP-DI · Doctrine ORM
 **Front-end:** HTML5 · CSS3 · Sass · JavaScript · Responsive design
@@ -19,7 +19,7 @@
 
 ---
 
-## ⭐ Featured projects
+##  Featured projects
 
 | Project | Description | Stack |
 |---|---|---|
@@ -30,7 +30,7 @@
 | [**League Analyzer**](https://github.com/Andreww-Vergara/league-analyzer) | Basketball league manager: teams, players, standings and comparisons | Python, OOP |
 | [**Web Projects**](https://github.com/Andreww-Vergara/web-projects) | Static websites with live demos | HTML, CSS, JavaScript |
 
-## 📚 Exercises
+##  Exercises
 
 [Python exercises](https://github.com/Andreww-Vergara/python-exercises) · [Java exercises](https://github.com/Andreww-Vergara/java-exercises) · [JavaScript exercises](https://github.com/Andreww-Vergara/javascript-exercises)
 
